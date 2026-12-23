@@ -33,3 +33,7 @@ Use a disposable test guild first. This branch was checked with Python syntax co
 `/channel annoucments` — refresh permanent channel embeds (legacy spelling retained).  
 `/commands` — command help.  
 `/ping` — connectivity check.
+
+## Windows local hosting
+
+Download/extract this branch's ZIP, install Python 3.10+ if needed, then double-click `Start-Ryanair.cmd`. The launcher creates a virtual environment and installs dependencies automatically. Enter your server ID and paste the Discord bot token into its **hidden local prompt**, not a chat or GitHub file. Saving the token is optional; if you choose yes, Windows DPAPI encrypts it for your current user. The launcher keeps local bot data and the optional encrypted configuration under `%LOCALAPPDATA%\RyanairVirtualBot`, separate from the repository. Keep the console open to keep the bot online. To forget saved configuration, run `py -3 start_windows.py --reset` from the extracted folder. The Windows-specific startup and encryption flow requires a real Windows test.
